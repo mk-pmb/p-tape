@@ -1,5 +1,5 @@
 { "name": "p-tape",
-  "version": "4.0.4",
+  "version": "4.0.5",
   "description": "Alias module for \"tape-promise/tape\", to make it easier to use with my favorite eslint rules. Also depends on tape so you don't have to.",
   "keywords": [ "tape" ],
 
@@ -21,15 +21,12 @@
   "directories": { "test": "test" },
   "eslintConfig": { "extends": "nodejs-pmb" },
 
-  "overrides": {
-    "glob": "^15.0.3"
-  },
   "dependencies": {
     "tape": "^5.11.0",
     "tape-promise": "^4.0.0"
   },
   "devDependencies": {
-    "eslint-config-nodejs-pmb": "^0.3.20",
+    "eslint-config-nodejs-pmb": "^0.3.22",
     "eslint-plugin-json-light-pmb": "^1.0.7",
     "eslint-plugin-n": "^18.6.0",
     "eslint-pretty-pmb": "^1.0.8",
